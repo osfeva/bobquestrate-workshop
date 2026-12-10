@@ -1,4 +1,4 @@
-# Bobchestrate Workshop - Building AI Agents with watsonx Orchestrate and IBM Bob
+# Bobchestrate Workshop - Building AI agents with watsonx Orchestrate and IBM Bob
 
 <p align="center">
   <img src="Bobchestrate_Workshop_logo_new.png" alt="Bobchestrate Workshop Logo" width="700">
